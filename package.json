@@ -1,0 +1,23 @@
+{
+  "name": "handcrank",
+  "version": "0.1.0",
+  "description": "Say what should move, and get gears you can print, cut from cardboard and turn by hand",
+  "license": "MIT",
+  "author": "Sejal Joshi",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.11" },
+  "bin": { "handcrank": "./src/cli.js" },
+  "scripts": {
+    "start": "node src/cli.js serve",
+    "test": "node --test test/*.test.js",
+    "test:browser": "node scripts/browser-check.js",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test",
+    "bench": "node scripts/bench.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
