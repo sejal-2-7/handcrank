@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handcrank</title>
+  <link rel="icon" href="/web/icon.svg">
+  <link rel="stylesheet" href="/web/style.css">
+  <script type="module" src="/web/app.js"></script>
+</head>
+<body>
+  <main>
+    <form id="wish" autocomplete="off">
+      <header>
+        <h1>Handcrank</h1>
+        <p>Say what should move when you turn a handle. You get gears you can cut from cardboard.</p>
+      </header>
+      <label class="line">Start from <select id="example"></select></label>
+      <label class="line">Name <input id="title" maxlength="48" required></label>
+      <div id="moves"></div>
+      <div id="add">
+        <button type="button" data-add="turn">Add something that turns</button>
+        <button type="button" data-add="step">Add something that stops and goes</button>
+        <button type="button" data-add="lever">Add a lever that changes speed</button>
+      </div>
+      <details>
+        <summary>Cardboard, sticks and paper</summary>
+        <label class="line">Cardboard <span><input id="card" type="number" min="1" max="10" step="0.1"> mm thick</span></label>
+        <label class="line">Sticks <span><input id="axle" type="number" min="2" max="10" step="0.1"> mm thick</span></label>
+        <label class="line">Tooth size <span><input id="tooth" type="number" min="2" max="8" step="0.1"> mm</span></label>
+        <label class="line">Slack <span><input id="slack" type="number" min="0" max="1.5" step="0.1"> mm, for rough cutting</span></label>
+        <label class="line">Paper <select id="paper"><option>A4</option><option>Letter</option></select></label>
+        <label class="line">Speeds may be off by <select id="within">
+          <option value="0.01">1 in 100</option>
+          <option value="0.001">1 in 1,000</option>
+          <option value="0.0001">1 in 10,000</option>
+        </select></label>
+      </details>
+    </form>
+
+    <section id="mat" aria-label="The machine">
+      <svg id="machine" role="img" aria-label="The machine, seen from the front"></svg>
+      <p id="problem" role="alert" hidden></p>
+      <div id="controls">
+        <button type="button" id="run">Turn the handle</button>
+        <label>Speed <input id="pace" type="range" min="0.05" max="1.5" step="0.05" value="0.25"></label>
+        <button type="button" id="less" aria-label="Turn the handle a little back">Back a bit</button>
+        <button type="button" id="more" aria-label="Turn the handle a little on">On a bit</button>
+        <div id="lever" role="group" aria-label="Lever"></div>
+      </div>
+    </section>
+
+    <section id="side">
+      <h2 id="name"></h2>
+      <p id="size" aria-live="polite"></p>
+      <p id="actions">
+        <button type="button" id="save" disabled>Save the PDF</button>
+        <button type="button" id="open" disabled>Open it</button>
+        <button type="button" id="check" disabled>Test the sheets</button>
+      </p>
+      <div id="report" aria-live="polite"></div>
+      <h2>What turns</h2>
+      <div id="outs"></div>
+      <h2 id="whose">Why it works</h2>
+      <ol id="why"></ol>
+    </section>
+  </main>
+</body>
+</html>
