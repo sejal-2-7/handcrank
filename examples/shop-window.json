@@ -1,0 +1,36 @@
+{
+  "title": "A shop window that moves",
+  "moves": [
+    {
+      "kind": "step",
+      "name": "Picture wheel",
+      "handle": 2,
+      "stops": 6,
+      "way": "any"
+    },
+    {
+      "kind": "turn",
+      "name": "Sun",
+      "handle": 5,
+      "turns": 1,
+      "way": "same"
+    },
+    {
+      "kind": "lever",
+      "name": "Fan",
+      "way": "any",
+      "speeds": [
+        {
+          "name": "slow",
+          "handle": 2,
+          "turns": 1
+        },
+        {
+          "name": "fast",
+          "handle": 1,
+          "turns": 2
+        }
+      ]
+    }
+  ]
+}

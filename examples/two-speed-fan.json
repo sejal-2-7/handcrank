@@ -1,0 +1,22 @@
+{
+  "title": "A fan with two speeds",
+  "moves": [
+    {
+      "kind": "lever",
+      "name": "Fan",
+      "way": "any",
+      "speeds": [
+        {
+          "name": "slow",
+          "handle": 3,
+          "turns": 1
+        },
+        {
+          "name": "fast",
+          "handle": 1,
+          "turns": 1
+        }
+      ]
+    }
+  ]
+}

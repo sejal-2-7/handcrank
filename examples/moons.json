@@ -1,0 +1,26 @@
+{
+  "title": "Days, weeks and moons",
+  "moves": [
+    {
+      "kind": "turn",
+      "name": "Day",
+      "handle": 1,
+      "turns": 2,
+      "way": "any"
+    },
+    {
+      "kind": "step",
+      "name": "Day of the week",
+      "handle": 0.5,
+      "stops": 7,
+      "way": "any"
+    },
+    {
+      "kind": "turn",
+      "name": "Moon",
+      "handle": 29.530589,
+      "turns": 2,
+      "way": "any"
+    }
+  ]
+}

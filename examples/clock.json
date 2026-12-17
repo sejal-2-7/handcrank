@@ -1,0 +1,26 @@
+{
+  "title": "A clock with three hands",
+  "moves": [
+    {
+      "kind": "turn",
+      "name": "Minutes",
+      "handle": 1,
+      "turns": 1,
+      "way": "same"
+    },
+    {
+      "kind": "turn",
+      "name": "Hours",
+      "handle": 12,
+      "turns": 1,
+      "way": "same"
+    },
+    {
+      "kind": "turn",
+      "name": "Day and night",
+      "handle": 24,
+      "turns": 1,
+      "way": "same"
+    }
+  ]
+}

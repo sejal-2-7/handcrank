@@ -1,0 +1,27 @@
+{
+  "title": "Three speeds, like a small car",
+  "moves": [
+    {
+      "kind": "lever",
+      "name": "Wheel",
+      "way": "any",
+      "speeds": [
+        {
+          "name": "first",
+          "handle": 3,
+          "turns": 1
+        },
+        {
+          "name": "second",
+          "handle": 2,
+          "turns": 1
+        },
+        {
+          "name": "third",
+          "handle": 1,
+          "turns": 1
+        }
+      ]
+    }
+  ]
+}
